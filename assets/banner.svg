@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Miguel do Vale, Desenvolvedor Full Stack, Redes e Cibersegurança">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0f10"/>
+      <stop offset="1" stop-color="#1a1410"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb36b"/>
+      <stop offset="0.55" stop-color="#f2701c"/>
+      <stop offset="1" stop-color="#c4471a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f2701c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f2701c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- grade sutil -->
+    <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+      <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+      <path d="M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300M960 0V300M1080 0V300"/>
+    </g>
+
+    <!-- sol nascendo à direita -->
+    <g transform="translate(975 300)">
+      <circle r="250" fill="url(#glow)">
+        <animate attributeName="r" values="235;260;235" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#f2701c" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+        <line x1="0" y1="-150" x2="0" y2="-200"/>
+        <line x1="106" y1="-106" x2="141" y2="-141"/>
+        <line x1="150" y1="0" x2="200" y2="0"/>
+        <line x1="106" y1="106" x2="141" y2="141"/>
+        <line x1="0" y1="150" x2="0" y2="200"/>
+        <line x1="-106" y1="106" x2="-141" y2="141"/>
+        <line x1="-150" y1="0" x2="-200" y2="0"/>
+        <line x1="-106" y1="-106" x2="-141" y2="-141"/>
+        <line x1="57" y1="-139" x2="76" y2="-185"/>
+        <line x1="139" y1="-57" x2="185" y2="-76"/>
+        <line x1="139" y1="57" x2="185" y2="76"/>
+        <line x1="57" y1="139" x2="76" y2="185"/>
+        <line x1="-57" y1="139" x2="-76" y2="185"/>
+        <line x1="-139" y1="57" x2="-185" y2="76"/>
+        <line x1="-139" y1="-57" x2="-185" y2="-76"/>
+        <line x1="-57" y1="-139" x2="-76" y2="-185"/>
+      </g>
+      <circle r="120" fill="url(#sun)"/>
+    </g>
+
+    <!-- texto -->
+    <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <text x="70" y="98" fill="#f2701c" font-size="15" font-weight="600" letter-spacing="4">ENGENHARIA DE SOFTWARE · UNDB</text>
+      <text x="66" y="172" fill="#f5f1ec" font-size="66" font-weight="700" letter-spacing="-1">Miguel do Vale</text>
+      <text x="70" y="218" fill="#c9c2bb" font-size="24" font-weight="400">Desenvolvedor Full Stack · Redes e Cibersegurança</text>
+      <rect x="70" y="244" width="64" height="3" rx="1.5" fill="#f2701c">
+        <animate attributeName="width" values="64;120;64" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
