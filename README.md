@@ -132,13 +132,13 @@ Trilha de estudos em andamento, começando pela base de redes.
 <a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="https://img.shields.io/badge/Cisco-Networking_Basics-161616?style=for-the-badge&logo=cisco&logoColor=F2701C&labelColor=161616&color=2A2A2A"/></a>
 <a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="https://img.shields.io/badge/Cisco-Linux_Unhatched-161616?style=for-the-badge&logo=cisco&logoColor=F2701C&labelColor=161616&color=2A2A2A"/></a>
 <a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity-161616?style=for-the-badge&logo=cisco&logoColor=F2701C&labelColor=161616&color=2A2A2A"/></a>
-<img src="https://img.shields.io/badge/Santander-Bootcamp_de_Ciberseguran%C3%A7a_·_em_andamento-161616?style=for-the-badge&logo=santander&logoColor=F2701C&labelColor=161616&color=2A2A2A"/>
+<img src="https://img.shields.io/badge/Santander-Bootcamp_de_Ciberseguran%C3%A7a_·_em_andamento-161616?style=for-the-badge&labelColor=161616&color=2A2A2A"/>
 
 <br/>
 
 ## Stack
 
-| | |
+| Área | Tecnologias |
 |---|---|
 | **Linguagens** | ![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=flat-square&logo=typescript&logoColor=F2701C) ![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=flat-square&logo=javascript&logoColor=F2701C) ![Python](https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=F2701C) |
 | **Front-end** | ![React](https://img.shields.io/badge/React-161616?style=flat-square&logo=react&logoColor=F2701C) ![Next.js](https://img.shields.io/badge/Next.js-161616?style=flat-square&logo=nextdotjs&logoColor=F2701C) ![Tailwind](https://img.shields.io/badge/Tailwind-161616?style=flat-square&logo=tailwindcss&logoColor=F2701C) ![Vite](https://img.shields.io/badge/Vite-161616?style=flat-square&logo=vite&logoColor=F2701C) ![Three.js](https://img.shields.io/badge/Three.js-161616?style=flat-square&logo=threedotjs&logoColor=F2701C) ![GSAP](https://img.shields.io/badge/GSAP-161616?style=flat-square&logo=greensock&logoColor=F2701C) |
