@@ -208,36 +208,40 @@ def lasete(t):
 
 # ------------------------------------------------------------------ Software House
 def sh(t):
-    import math
-    cx, cy, R = 840, 160, 96
-    pts = [(cx + R * math.cos(math.radians(60 * i - 90)), cy + R * math.sin(math.radians(60 * i - 90))) for i in range(6)]
-    cols = ["#FF2D95", "#3CC8F5", "#FF2D95", "#007BA7", "#FF2D95", "#3CC8F5"]
-    pieces = []
-    for i in range(6):
-        a, b = pts[i], pts[(i + 1) % 6]
-        mx, my = (a[0] + b[0]) / 2 - cx, (a[1] + b[1]) / 2 - cy
-        n = math.hypot(mx, my)
-        dx, dy = mx / n * 34, my / n * 34
-        pieces.append(
-            f'<polygon points="{cx},{cy} {a[0]:.1f},{a[1]:.1f} {b[0]:.1f},{b[1]:.1f}" fill="{cols[i]}" fill-opacity=".9" '
-            f'stroke="#0A0A0A" stroke-width="3" class="pc" style="--dx:{dx:.1f}px;--dy:{dy:.1f}px;animation-delay:{i * 0.08:.2f}s"/>'
-        )
+    """Logo da SH (dois hexágonos abertos + trilhas de circuito) se desenhando em loop."""
+    logo = (
+        '<defs><linearGradient id="hxg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2D95"/>'
+        '<stop offset=".5" stop-color="#9b4dff"/><stop offset="1" stop-color="#2f7dff"/></linearGradient></defs>'
+        '<g fill="none" stroke-linecap="round" stroke-linejoin="round">'
+        '<path class="dr d1" pathLength="1" d="M79.4 33 L50 16 L20.6 33 L20.6 67 L50 84 L79.4 67" stroke="url(#hxg)" stroke-width="4.2"/>'
+        '<path class="dr d2" pathLength="1" d="M67.3 40 L50 30 L32.7 40 L32.7 60 L50 70 L67.3 60" stroke="#FF2D95" stroke-width="3.6"/>'
+        '<path class="dr d3" pathLength="1" d="M28 15 L41 8" stroke="#3CC8F5" stroke-width="2.6"/>'
+        '<path class="dr d3" pathLength="1" d="M62 7 L82 18 L82 34" stroke="#3CC8F5" stroke-width="2.6"/>'
+        '<path class="dr d3" pathLength="1" d="M9 47 L9 68 L19 77" stroke="#3CC8F5" stroke-width="2.6"/>'
+        '<path class="dr d3" pathLength="1" d="M64 93 L79 85" stroke="#3CC8F5" stroke-width="2.6"/>'
+        '<path class="dr d3" pathLength="1" d="M84 50 L84 70" stroke="#2f7dff" stroke-width="2.6"/>'
+        '</g>'
+        '<g class="nd"><circle cx="62" cy="7" r="3.4" fill="#3CC8F5"/><circle cx="9" cy="47" r="3.4" fill="#3CC8F5"/>'
+        '<circle cx="67.3" cy="40" r="3.2" fill="#FF2D95"/><circle cx="67.3" cy="60" r="3.2" fill="#FF2D95"/></g>'
+    )
     dots = "".join(
         f'<circle cx="{x}" cy="{y}" r="1.3" fill="#3CC8F5" fill-opacity=".22"/>' for x in range(20, 1000, 28) for y in range(18, 320, 28)
     )
     body = (
         '<style>'
-        '.pc{animation:ex 5s cubic-bezier(.65,0,.35,1) infinite}'
-        '@keyframes ex{0%,30%,100%{transform:translate(0,0)}55%,75%{transform:translate(var(--dx),var(--dy))}}'
-        '.hexo{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}'
+        '.dr{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 7s cubic-bezier(.65,0,.35,1) infinite}'
+        '.d2{animation-delay:.35s}.d3{animation-delay:.7s}'
+        '@keyframes draw{0%{stroke-dashoffset:1;opacity:1}28%{stroke-dashoffset:0}85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}'
+        '.nd circle{animation:pu 2.4s ease-in-out infinite}@keyframes pu{50%{fill-opacity:.45}}'
+        '.glow{animation:gl 7s ease-in-out infinite}@keyframes gl{0%,25%{filter:drop-shadow(0 0 2px rgba(60,200,245,.4))}45%{filter:drop-shadow(0 0 10px rgba(255,45,149,.8)) drop-shadow(0 0 22px rgba(60,200,245,.5))}85%,100%{filter:drop-shadow(0 0 4px rgba(155,77,255,.5))}}'
+        '.fl{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}'
         '.neon{animation:nn 3.5s ease-in-out infinite}@keyframes nn{50%{filter:drop-shadow(0 0 4px #FF2D95) drop-shadow(0 0 14px #FF2D95)}0%,100%{filter:drop-shadow(0 0 2px #FF2D95) drop-shadow(0 0 8px rgba(255,45,149,.6))}}'
         '.scan{animation:sc 4s linear infinite}@keyframes sc{from{transform:translateY(-40px)}to{transform:translateY(340px)}}'
         '</style>'
         '<defs><radialGradient id="shg" cx=".84" cy=".5" r=".45"><stop offset="0" stop-color="#3CC8F5" stop-opacity=".22"/><stop offset="1" stop-color="#3CC8F5" stop-opacity="0"/></radialGradient></defs>'
         f'<rect width="{W}" height="{H}" fill="#0A0A0A"/><g>{dots}</g><rect width="{W}" height="{H}" fill="url(#shg)"/>'
         f'<rect class="scan" x="0" y="0" width="1000" height="2" fill="#3CC8F5" fill-opacity=".25"/>'
-        f'<g class="hexo">{"".join(pieces)}</g>'
-        f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="#3CC8F5" stroke-width="1.5" stroke-opacity=".5" transform="translate({cx} {cy}) scale(1.42) translate({-cx} {-cy})"/>'
+        f'<g class="fl"><g class="glow"><svg x="725" y="45" width="230" height="230" viewBox="0 0 100 100" overflow="visible">{logo}</svg></g></g>'
         f'<text x="48" y="96" class="neon" font-family="Orbitron" font-size="46" fill="#ffffff" letter-spacing="1">SOFTWARE HOUSE</text>'
         f'<text x="50" y="126" font-family="Geist" font-size="16" fill="#3CC8F5">{escape(t["sub"])}</text>'
         f'<rect x="48" y="146" width="{tw(t["role"], 14, 0.74) + 28}" height="30" fill="#FF2D95"/>'
