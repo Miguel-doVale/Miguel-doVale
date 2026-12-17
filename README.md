@@ -9,7 +9,7 @@
 <a href="https://sun-akuma.itch.io"><img src="https://img.shields.io/badge/itch.io-161616?style=for-the-badge&logo=itchdotio&logoColor=F2701C"/></a>
 <img src="https://img.shields.io/badge/S%C3%A3o%20Lu%C3%ADs%20·%20MA-161616?style=for-the-badge&logo=googlemaps&logoColor=F2701C"/>
 
-<p align="center"><b>Português</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>Português</b> · <a href="https://github.com/Miguel-doVale/Miguel-doVale/blob/main/README.en.md">English</a></p>
 
 </div>
 
