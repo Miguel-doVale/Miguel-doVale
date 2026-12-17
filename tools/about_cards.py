@@ -25,7 +25,7 @@ TEXT = {
         "qcap": "qubit em superposição",
         "tiles": [
             ("code", "Full stack", "Front-end e back-end"),
-            ("shield", "Redes e cyber", "Trilha Cisco e Santander"),
+            ("shield", "Redes e cyber", "Certificações Cisco"),
             ("build", "Software House", "Gestão e dev full stack"),
             ("pin", "São Luís, MA", "Aberto a estágio"),
         ],
@@ -39,7 +39,7 @@ TEXT = {
         "qcap": "qubit in superposition",
         "tiles": [
             ("code", "Full stack", "Front end and back end"),
-            ("shield", "Networks & cyber", "Cisco and Santander track"),
+            ("shield", "Networks & cyber", "Cisco certifications"),
             ("build", "Software House", "Management and full stack"),
             ("pin", "São Luís, Brazil", "Open to internships"),
         ],
