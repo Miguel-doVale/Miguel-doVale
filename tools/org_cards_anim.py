@@ -144,8 +144,8 @@ def ladg(t):
 def larp(t):
     rob = Path("/tmp/rob.svg").read_text()
     rob = re.sub(r'<svg class="rob"[^>]*>', "", rob).replace("</svg>", "")
-    tape = ("larp /// " * 18)
-    tape2 = (f"{t['tape2'][0]} /// {t['tape2'][1]} /// " * 9)
+    tape = ("LARP /// " * 18)
+    tape2 = (f"{t['tape2'][0].upper()} /// {t['tape2'][1].upper()} /// " * 9)
     chev_cells = [(0, 0), (1, 1), (2, 2), (1, 3), (0, 4)]
     chev = "".join(f'<rect x="{bx + cx}" y="{cy}" width="1" height="1"/>' for bx in (0, 5, 10) for cx, cy in chev_cells)
     body = (

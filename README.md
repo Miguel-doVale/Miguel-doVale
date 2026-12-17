@@ -17,9 +17,11 @@
 
 ## Sobre
 
-Desenvolvedor full stack, com atuação em front-end e back-end. Estudante de Engenharia de Software na UNDB e técnico em Desenvolvimento de Sistemas pelo SENAI.
-
-Atualmente direciono meus estudos para redes de computadores e cibersegurança, com interesse também em infraestrutura. Fora do dia a dia de desenvolvimento, acompanho de perto computação quântica, área que une programação e física.
+<p align="center">
+<img src="assets/about.svg" width="100%" alt="Sobre mim. Desenvolvedor full stack, com atuação em front-end e back-end. Estudante de Engenharia de Software na UNDB e técnico em Desenvolvimento de Sistemas pelo SENAI. Atualmente direciono meus estudos para redes de computadores e cibersegurança, com interesse também em infraestrutura. Fora do dia a dia de desenvolvimento, acompanho de perto computação quântica, área que une programação e física."/>
+<br/><br/>
+<img src="assets/agora.svg" width="100%" alt=""/>
+</p>
 
 <br/>
 
