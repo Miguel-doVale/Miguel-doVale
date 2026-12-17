@@ -15,8 +15,6 @@
 
 <br/>
 
-## About
-
 <p align="center">
 <img src="assets/en/about.svg" width="100%" alt="About me. Full stack developer working across front end and back end. Software Engineering student at UNDB and Systems Development technician from SENAI. Currently focusing my studies on computer networks and cybersecurity, with an interest in infrastructure as well. Outside day-to-day development, I closely follow quantum computing, where programming meets physics."/>
 <br/><br/>
