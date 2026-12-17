@@ -48,7 +48,8 @@ ORGS = [
             "Site institucional em React, TypeScript e Supabase, com acesso por RLS",
             "Dashboard interno de projetos e sprints, com três níveis de acesso",
         ],
-        "bg": [("0", "#050505"), ("1", "#2a2a2a")],
+        "bg": [("0", "#000000"), ("1", "#000000")],
+        "no_deco": True,
         "ink": "#ffffff",
         "soft": "#ffffffb3",
         "pill_bg": "#ffffff",
@@ -127,8 +128,7 @@ def card(org: dict) -> str:
   </defs>
   <g clip-path="url(#frame)">
     <rect width="{W}" height="{h}" fill="url(#bg)"/>
-    <circle cx="{W - 40}" cy="-30" r="190" fill="#ffffff" opacity="0.05"/>
-    <circle cx="{W - 120}" cy="{h + 60}" r="150" fill="#ffffff" opacity="0.04"/>
+    {"" if org.get("no_deco") else f'<circle cx="{W - 40}" cy="-30" r="190" fill="#ffffff" opacity="0.05"/><circle cx="{W - 120}" cy="{h + 60}" r="150" fill="#ffffff" opacity="0.04"/>'}
     <rect x="56" y="{logo_y}" width="150" height="150" rx="22" fill="{org.get('logo_bg', '#ffffff')}"/>
     <image x="56" y="{logo_y}" width="150" height="150" clip-path="url(#logo)" preserveAspectRatio="xMidYMid slice" xlink:href="{logo_data(org['logo'])}"/>
     <g font-family="{FONT}">
@@ -144,6 +144,58 @@ def card(org: dict) -> str:
 """
 
 
+MONO = "'JetBrains Mono', 'Space Mono', 'DejaVu Sans Mono', Consolas, monospace"
+
+
+def larp_card(org: dict) -> str:
+    """Card da LARP no estilo do Instagram dela: amarelo, preto, faixas brancas e setas pixeladas."""
+    h = 290
+    strip = ("larp  ///  " * 22).strip()
+
+    def chevron(x, y, s=10):
+        # seta pixelada em ">"
+        cells = [(0, 0), (1, 1), (2, 2), (1, 3), (0, 4)]
+        return "".join(f'<rect x="{x + cx * s}" y="{y + cy * s}" width="{s}" height="{s}" fill="#0A0A0A"/>' for cx, cy in cells)
+
+    chevs = "".join(chevron(790 + i * 60, 116, 12) for i in range(3))
+    bullets = "".join(
+        f'<rect x="250" y="{200 + i * 28 - 9}" width="8" height="8" fill="#0A0A0A"/>'
+        f'<text x="268" y="{200 + i * 28}" fill="#0A0A0A" font-size="16" font-weight="600">{escape(b)}</text>'
+        for i, b in enumerate(org["bullets"])
+    )
+    pw = int(len(org["role"]) * 10.5) + 30
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="{escape(org['name'])}: {escape(org['role'])}">
+  <defs>
+    <clipPath id="frame"><rect width="{W}" height="{h}" rx="16"/></clipPath>
+    <clipPath id="logo"><rect x="56" y="70" width="150" height="150" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="{W}" height="{h}" fill="#FBC118"/>
+    <g transform="rotate(-1.2 500 20)">
+      <rect x="-20" y="6" width="{W + 40}" height="34" fill="#ffffff"/>
+      <text x="-10" y="30" fill="#0A0A0A" font-family="{FONT}" font-size="19">{escape(strip)}</text>
+    </g>
+    <g transform="rotate(1 500 {h - 22})">
+      <rect x="-20" y="{h - 40}" width="{W + 40}" height="34" fill="#ffffff"/>
+      <text x="-40" y="{h - 16}" fill="#0A0A0A" font-family="{FONT}" font-size="19">{escape(strip)}</text>
+    </g>
+    <rect x="56" y="70" width="150" height="150" rx="22" fill="#0A0A0A"/>
+    <image x="56" y="70" width="150" height="150" clip-path="url(#logo)" preserveAspectRatio="xMidYMid slice" xlink:href="{logo_data(org['logo'])}"/>
+    <g font-family="{MONO}">
+      <text x="250" y="108" fill="#0A0A0A" font-size="34" font-weight="800" letter-spacing="1">LARP</text>
+      <text x="250" y="132" fill="#0A0A0A" font-size="13.5" font-weight="700" opacity="0.8">{escape(org['full'].upper())}</text>
+      <rect x="250" y="146" width="{pw}" height="28" fill="#ffffff"/>
+      <text x="{250 + pw / 2}" y="165" fill="#0A0A0A" font-size="14" font-weight="800" text-anchor="middle">{escape(org['role'].upper())}</text>
+      <text x="{250 + pw + 14}" y="165" fill="#0A0A0A" font-size="13.5" font-weight="600" opacity="0.8">{escape(org['since'])}</text>
+      {bullets}
+    </g>
+    {chevs}
+  </g>
+</svg>
+"""
+
+
 for org in ORGS:
-    (OUT / f"{org['slug']}.svg").write_text(card(org), encoding="utf-8")
+    svg = larp_card(org) if org["slug"] == "larp" else card(org)
+    (OUT / f"{org['slug']}.svg").write_text(svg, encoding="utf-8")
     print("ok", org["slug"])
