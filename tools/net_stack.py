@@ -51,9 +51,9 @@ TEXT = {
     "pt": {
         "done": "concluído", "doing": "em andamento",
         "nodes": [
+            ("shield", ("Introduction to", "Cybersecurity"), "Cisco", True),
             ("router", ("Networking", "Basics"), "Cisco", True),
             ("term", ("Linux", "Unhatched"), "Cisco", True),
-            ("shield", ("Introduction to", "Cybersecurity"), "Cisco", True),
         ],
         "layers": [
             ("L5", "Front-end", [("react", "React"), ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind"), ("vite", "Vite"), ("threedotjs", "Three.js"), ("gsap", "GSAP")]),
@@ -68,9 +68,9 @@ TEXT = {
     "en": {
         "done": "completed", "doing": "in progress",
         "nodes": [
+            ("shield", ("Introduction to", "Cybersecurity"), "Cisco", True),
             ("router", ("Networking", "Basics"), "Cisco", True),
             ("term", ("Linux", "Unhatched"), "Cisco", True),
-            ("shield", ("Introduction to", "Cybersecurity"), "Cisco", True),
         ],
         "layers": [
             ("L5", "Front end", [("react", "React"), ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind"), ("vite", "Vite"), ("threedotjs", "Three.js"), ("gsap", "GSAP")]),

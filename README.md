@@ -75,7 +75,7 @@ Gamificação oficial do IT-WORKS, evento da Escola de Tecnologia da UNDB: caça
 
 ## Redes e cibersegurança
 
-<a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="assets/net.svg" width="100%" alt="Trilha de redes e cibersegurança: certificações Cisco Networking Basics, Linux Unhatched e Introduction to Cybersecurity"/></a>
+<a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="assets/net.svg" width="100%" alt="Trilha de redes e cibersegurança: certificações Cisco Introduction to Cybersecurity, Networking Basics e Linux Unhatched"/></a>
 
 <br/>
 

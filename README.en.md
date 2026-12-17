@@ -75,7 +75,7 @@ Official gamification for IT-WORKS, an event by UNDB's School of Technology: a Q
 
 ## Networks and cybersecurity
 
-<a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="assets/en/net.svg" width="100%" alt="Networking and cybersecurity track: Cisco Networking Basics, Linux Unhatched and Introduction to Cybersecurity"/></a>
+<a href="https://www.linkedin.com/in/miguelvictordovale/details/certifications/"><img src="assets/en/net.svg" width="100%" alt="Networking and cybersecurity track: Cisco Introduction to Cybersecurity, Networking Basics and Linux Unhatched"/></a>
 
 <br/>
 
