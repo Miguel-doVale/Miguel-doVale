@@ -144,8 +144,12 @@ def ladg(t):
 def larp(t):
     rob = Path("/tmp/rob.svg").read_text()
     rob = re.sub(r'<svg class="rob"[^>]*>', "", rob).replace("</svg>", "")
-    tape = ("LARP /// " * 18)
-    tape2 = (f"{t['tape2'][0].upper()} /// {t['tape2'][1].upper()} /// " * 9)
+    # Igual ao site da SH: palavras em Geist 400, barras "///" em JetBrains Mono 800
+    sl = '<tspan font-family="Mono" font-size="17" dx="7">///</tspan><tspan dx="7"> </tspan>'
+    def tape_run(words, n):
+        return "".join(f'<tspan font-family="Geist">{escape(w)}</tspan>{sl}' for _ in range(n) for w in words)
+    tape = tape_run(["LARP"], 16)
+    tape2 = tape_run([t['tape2'][0].upper(), t['tape2'][1].upper()], 8)
     chev_cells = [(0, 0), (1, 1), (2, 2), (1, 3), (0, 4)]
     chev = "".join(f'<rect x="{bx + cx}" y="{cy}" width="1" height="1"/>' for bx in (0, 5, 10) for cx, cy in chev_cells)
     body = (
@@ -159,9 +163,9 @@ def larp(t):
         '</style>'
         f'<rect width="{W}" height="{H}" fill="#FBC118"/>'
         '<g transform="rotate(-2 500 30)"><rect x="-40" y="14" width="1080" height="38" fill="#fff"/>'
-        f'<g class="tp"><text x="0" y="40" font-family="Geist" font-size="20" fill="#0A0A0A" xml:space="preserve">{tape}{tape}</text></g></g>'
+        f'<g class="tp"><text x="0" y="40" font-size="19" fill="#0A0A0A" xml:space="preserve">{tape}{tape}</text></g></g>'
         f'<g transform="rotate(1.5 500 {H - 30})"><rect x="-40" y="{H - 52}" width="1080" height="38" fill="#fff"/>'
-        f'<g class="tp2"><text x="-1200" y="{H - 26}" font-family="Geist" font-size="20" fill="#0A0A0A" xml:space="preserve">{escape(tape2)}{escape(tape2)}</text></g></g>'
+        f'<g class="tp2"><text x="-1200" y="{H - 26}" font-size="19" fill="#0A0A0A" xml:space="preserve">{tape2}{tape2}</text></g></g>'
         '<g transform="translate(700 66)"><g style="filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)">'
         f'<svg width="124" height="133" viewBox="0 0 14 15" shape-rendering="crispEdges" overflow="visible"><g class="rob">{rob}</g></svg></g></g>'
         f'<g class="chv" transform="translate(856 178)"><svg width="96" height="32" viewBox="0 0 15 5" shape-rendering="crispEdges" fill="#0A0A0A">{chev}</svg></g>'

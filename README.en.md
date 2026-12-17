@@ -2,14 +2,14 @@
 
 <img src="assets/banner-en.svg" width="100%" alt="Miguel do Vale — Full Stack Developer · Networks and Cybersecurity"/>
 
-<br/>
 
-<a href="https://www.linkedin.com/in/miguelvictordovale/"><img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0YyNzAxQyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4="/></a>
-<a href="mailto:miguelvictorcavg@gmail.com"><img src="https://img.shields.io/badge/E--mail-161616?style=for-the-badge&logo=gmail&logoColor=F2701C"/></a>
-<a href="https://sun-akuma.itch.io"><img src="https://img.shields.io/badge/itch.io-161616?style=for-the-badge&logo=itchdotio&logoColor=F2701C"/></a>
-<img src="https://img.shields.io/badge/S%C3%A3o%20Lu%C3%ADs%20·%20MA-161616?style=for-the-badge&logo=googlemaps&logoColor=F2701C"/>
-
-<p align="center"><a href="https://github.com/Miguel-doVale">Português</a> · <b>English</b></p>
+<p align="center">
+<a href="https://www.linkedin.com/in/miguelvictordovale/"><img src="assets/links/linkedin.svg" height="46" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:miguelvictorcavg@gmail.com"><img src="assets/links/email.svg" height="46" alt="E-mail"/></a>&nbsp;
+<a href="https://sun-akuma.itch.io"><img src="assets/links/itch.svg" height="46" alt="itch.io"/></a>&nbsp;
+<img src="assets/links/local-en.svg" height="46" alt="São Luís, MA"/>&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Miguel-doVale"><img src="assets/links/lang-en.svg" height="46" alt="Ler em português"/></a>
+</p>
 
 </div>
 

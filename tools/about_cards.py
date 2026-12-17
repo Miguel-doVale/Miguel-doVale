@@ -26,7 +26,7 @@ TEXT = {
         "tiles": [
             ("code", "Full stack", "Front-end e back-end"),
             ("shield", "Redes e cyber", "Trilha Cisco e Santander"),
-            ("build", "Software House", "Back-end da SEMISPE"),
+            ("build", "Software House", "Gestão e dev full stack"),
             ("pin", "São Luís, MA", "Aberto a estágio"),
         ],
     },
@@ -40,7 +40,7 @@ TEXT = {
         "tiles": [
             ("code", "Full stack", "Front end and back end"),
             ("shield", "Networks & cyber", "Cisco and Santander track"),
-            ("build", "Software House", "SEMISPE back end"),
+            ("build", "Software House", "Management and full stack"),
             ("pin", "São Luís, Brazil", "Open to internships"),
         ],
     },
