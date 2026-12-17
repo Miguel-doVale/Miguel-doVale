@@ -21,74 +21,6 @@ Atualmente direciono meus estudos para redes de computadores e cibersegurança, 
 
 <br/>
 
-## Organizações
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:b50067,100:06c2e3&height=60&text=SOFTWARE%20HOUSE%20UNDB&fontSize=20&fontColor=FFFFFF&fontAlignY=65"/>
-
-<br/><br/>
-
-<img src="assets/sh_logo.png" width="110"/>
-
-**Gestor e Desenvolvedor Full Stack** · empresa-escola de software da UNDB
-
-Back-end do Portal do Parque Tecnológico de São Luís, para a SEMISPE: APIs REST em NestJS e MySQL, testes no Postman e ambiente em Docker<br/>
-Front-end da gamificação oficial do IT-WORKS, em React e Three.js
-
-![SH](https://img.shields.io/badge/gestor-FF2E9F?style=for-the-badge)
-![SH](https://img.shields.io/badge/dev_full_stack-FF2E9F?style=for-the-badge)
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:3A3A3A&height=60&text=LASETE&fontSize=20&fontColor=FFFFFF&fontAlignY=65"/>
-
-<br/><br/>
-
-<img src="assets/lasete_logo.png" width="110"/>
-
-**Diretor de Projetos** · Liga Acadêmica de Segurança e Tecnologias Emergentes
-
-Coordenação da diretoria de projetos, com equipe de 5 pessoas<br/>
-Site institucional em React, TypeScript e Supabase, com painel editorial e acesso controlado por RLS<br/>
-Dashboard interno de projetos, tarefas e sprints, com Firebase e três níveis de acesso
-
-![LASETE](https://img.shields.io/badge/diretor_de_projetos-3A3A3A?style=for-the-badge)
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1A47,100:6C2BD9&height=60&text=LADG&fontSize=20&fontColor=FFFFFF&fontAlignY=65"/>
-
-<br/><br/>
-
-<img src="assets/ladg_logo.jpg" width="110"/>
-
-**Diretor de Ensino** · Liga Acadêmica de Desenvolvimento de Games
-
-Integração acadêmica entre as ligas de jogos da UNDB, da UFMA e do CEUMA<br/>
-Monitor da UNDB GameJam<br/>
-1º lugar em Jogos Digitais na UNDB GameJam 2026, com o Sabotando Sanidade
-
-![LADG](https://img.shields.io/badge/diretor_de_ensino-6C2BD9?style=for-the-badge)
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:2B2B2B&height=60&text=LARP&fontSize=20&fontColor=F2B705&fontAlignY=65"/>
-
-<br/><br/>
-
-<img src="assets/larp_logo.png" width="110"/>
-
-**Ligante** · Liga Acadêmica de Robótica e Programação
-
-Gerente financeiro de setembro a novembro de 2026
-
-![LARP](https://img.shields.io/badge/ligante-F2B705?style=for-the-badge&logoColor=black)
-
-</div>
-
-<br/>
-
 ## Projetos em destaque
 
 <table>
@@ -122,6 +54,20 @@ Gamificação oficial do IT-WORKS, evento da Escola de Tecnologia da UNDB: caça
 </td>
 </tr>
 </table>
+
+<br/>
+
+## Organizações
+
+<p align="center">
+<img src="assets/orgs/software-house.svg" width="100%" alt="Software House UNDB: Gestor e Desenvolvedor Full Stack"/>
+<br/><br/>
+<img src="assets/orgs/lasete.svg" width="100%" alt="LASETE: Diretor de Projetos"/>
+<br/><br/>
+<img src="assets/orgs/ladg.svg" width="100%" alt="LADG: Diretor de Ensino"/>
+<br/><br/>
+<img src="assets/orgs/larp.svg" width="100%" alt="LARP: Ligante"/>
+</p>
 
 <br/>
 

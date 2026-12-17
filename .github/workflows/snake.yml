@@ -12,8 +12,10 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     steps:
-      # 1. Gera o SVG da cobrinha a partir do seu grid de contribuições real
-      - uses: Platane/snk@v3
+      # 1. Gera o SVG da cobrinha a partir do seu grid de contribuições real.
+      #    Versão svg-only: roda direto no Node, sem baixar imagem Docker
+      #    (a versão com Docker falhou em 16/12/2026 ao puxar a imagem).
+      - uses: Platane/snk/svg-only@v3
         id: snake-gif
         with:
           github_user_name: ${{ github.repository_owner }}
