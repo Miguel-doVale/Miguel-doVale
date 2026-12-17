@@ -94,6 +94,17 @@ ORGS = [
     },
 ]
 
+EN = {
+    "software-house": {"full": "UNDB's software studio", "role": "Manager & Full Stack Developer", "since": "Jun 2026 – present",
+        "bullets": ["Back end of the São Luís Technology Park portal, built for SEMISPE", "REST APIs in NestJS and MySQL, tested in Postman, running in Docker", "Front end for IT-WORKS' official gamification, in React and Three.js"]},
+    "lasete": {"full": "Academic League of Security and Emerging Technologies", "role": "Projects Director", "since": "Nov 2026 – present",
+        "bullets": ["Leading the projects board, a team of 5 people", "League website in React, TypeScript and Supabase, with RLS access control", "Internal dashboard for projects and sprints, with three access levels"]},
+    "ladg": {"full": "Academic League of Game Development", "role": "Education Director", "since": "Nov 2026 – present",
+        "bullets": ["Academic partnership between the game leagues of UNDB, UFMA and CEUMA", "UNDB GameJam mentor", "1st place in Digital Games at UNDB GameJam 2026, with Sabotando Sanidade"]},
+    "larp": {"full": "Academic League of Robotics and Programming", "role": "Member", "since": "Jul 2026 – present",
+        "bullets": ["Financial manager from September to November 2026"]},
+}
+
 W = 1000
 
 
@@ -195,7 +206,9 @@ def larp_card(org: dict) -> str:
 """
 
 
-for org in ORGS:
-    svg = larp_card(org) if org["slug"] == "larp" else card(org)
-    (OUT / f"{org['slug']}.svg").write_text(svg, encoding="utf-8")
+(OUT / "en").mkdir(exist_ok=True)
+for base in ORGS:
+    for lang, org, out in (("pt", base, OUT), ("en", {**base, **EN[base["slug"]]}, OUT / "en")):
+        svg = larp_card(org) if org["slug"] == "larp" else card(org)
+        (out / f"{org['slug']}.svg").write_text(svg, encoding="utf-8")
     print("ok", org["slug"])
