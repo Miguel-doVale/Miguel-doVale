@@ -145,6 +145,7 @@ def larp(t):
     rob = Path("/tmp/rob.svg").read_text()
     rob = re.sub(r'<svg class="rob"[^>]*>', "", rob).replace("</svg>", "")
     tape = ("larp /// " * 18)
+    tape2 = (f"{t['tape2'][0]} /// {t['tape2'][1]} /// " * 9)
     chev_cells = [(0, 0), (1, 1), (2, 2), (1, 3), (0, 4)]
     chev = "".join(f'<rect x="{bx + cx}" y="{cy}" width="1" height="1"/>' for bx in (0, 5, 10) for cx, cy in chev_cells)
     body = (
@@ -160,7 +161,7 @@ def larp(t):
         '<g transform="rotate(-2 500 30)"><rect x="-40" y="14" width="1080" height="38" fill="#fff"/>'
         f'<g class="tp"><text x="0" y="40" font-family="Geist" font-size="20" fill="#0A0A0A" xml:space="preserve">{tape}{tape}</text></g></g>'
         f'<g transform="rotate(1.5 500 {H - 30})"><rect x="-40" y="{H - 52}" width="1080" height="38" fill="#fff"/>'
-        f'<g class="tp2"><text x="-1200" y="{H - 26}" font-family="Geist" font-size="20" fill="#0A0A0A" xml:space="preserve">{tape}{tape}</text></g></g>'
+        f'<g class="tp2"><text x="-1200" y="{H - 26}" font-family="Geist" font-size="20" fill="#0A0A0A" xml:space="preserve">{escape(tape2)}{escape(tape2)}</text></g></g>'
         '<g transform="translate(700 66)"><g style="filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)">'
         f'<svg width="124" height="133" viewBox="0 0 14 15" shape-rendering="crispEdges" overflow="visible"><g class="rob">{rob}</g></svg></g></g>'
         f'<g class="chv" transform="translate(856 178)"><svg width="96" height="32" viewBox="0 0 15 5" shape-rendering="crispEdges" fill="#0A0A0A">{chev}</svg></g>'
@@ -266,7 +267,7 @@ TEXT = {
             "bullets": ["Integração acadêmica entre as ligas de jogos da UNDB, UFMA e CEUMA",
                         "Monitor da UNDB GameJam",
                         "Campeão em Jogos Digitais na UNDB GameJam 2026"]},
-        "larp": {"sub": "Robótica e programação", "role": "Ligante", "since": "jul. 2026 – atual",
+        "larp": {"sub": "Robótica e programação", "tape2": ("robótica", "programação"), "role": "Ligante", "since": "jul. 2026 – atual",
             "bullets": ["Gerente financeiro de setembro a novembro de 2026"]},
     },
     "en": {
@@ -282,7 +283,7 @@ TEXT = {
             "bullets": ["Academic partnership between the game leagues of UNDB, UFMA and CEUMA",
                         "UNDB GameJam mentor",
                         "1st place in Digital Games at UNDB GameJam 2026"]},
-        "larp": {"sub": "Robotics and programming", "role": "Member", "since": "Jul 2026 – present",
+        "larp": {"sub": "Robotics and programming", "tape2": ("robotics", "programming"), "role": "Member", "since": "Jul 2026 – present",
             "bullets": ["Financial manager from September to November 2026"]},
     },
 }
